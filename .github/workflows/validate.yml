@@ -183,7 +183,7 @@ jobs:
       - name: Install ImageMagick
         run: |
           sudo apt-get update
-          sudo apt-get install -y --no-install-recommends imagemagick
+          sudo apt-get install -y --no-install-recommends imagemagick librsvg2-bin
       - name: Validate Image Dimensions
         run: |
           EXIT_VALUE=0
