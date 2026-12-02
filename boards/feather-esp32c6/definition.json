@@ -216,6 +216,12 @@
         "SCL": 18
       }
     ],
-    "spiBuses": []
+    "spiBuses": [
+      {
+        "miso": "D23",
+        "mosi": "D22",
+        "sck": "D21"
+      }
+    ]
   }
 }
