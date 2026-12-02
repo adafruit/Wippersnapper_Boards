@@ -67,7 +67,7 @@
         },
         {
           "name":"D6",
-          "displayName":"6 (SPI CLK)",
+          "displayName":"6 (SPI CS0)",
           "dataType":"bool",
           "hasPWM":true,
           "hasServo":true
@@ -95,7 +95,7 @@
         },
         {
           "name":"D10",
-          "displayName":"10 (SPI CS0)",
+          "displayName":"10 (SPI CLK)",
           "dataType":"bool",
           "hasPWM":true,
           "hasServo":true
