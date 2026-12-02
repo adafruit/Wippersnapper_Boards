@@ -171,6 +171,13 @@
                 "SCL":40,
                 "default":true
             }
+        ],
+        "spiBuses":[
+            {
+                "miso":"D37",
+                "mosi":"D35",
+                "sck":"D36"
+            }
         ]
     }
 }
