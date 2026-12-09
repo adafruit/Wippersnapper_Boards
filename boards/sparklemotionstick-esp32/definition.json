@@ -63,6 +63,7 @@
       }
     ],
     "analogPins": [],
-    "i2cPorts": []
+    "i2cPorts": [],
+    "spiBuses": []
   }
 }

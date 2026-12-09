@@ -107,6 +107,13 @@
             "SDA": 1,
             "SCL": 0
         }
+      ],
+      "spiBuses": [
+        {
+            "miso": "MISO",
+            "mosi": "MOSI",
+            "sck": "SCK"
+        }
       ]
     }
 }
