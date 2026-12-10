@@ -16,7 +16,7 @@
       "rstPinName": "D6",
       "csPinName": "D8",
       "spiDescriptor": {
-        "csPinName": "D8"
+        "csPinName": "D8",
         "mosiPinName": "D35",
         "sckPinName": "D36",
         "misoPinName": "D37"
