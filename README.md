@@ -73,6 +73,57 @@ The following HDM snippet defines an I2C interface on port 0 with a `SDA` GPIO p
 ],
 ```
 
+Each `i2cPorts` entry may also include an optional `default` boolean (defaults to `false`) marking the port that is enabled/selected by default. If no port is flagged, the port with the lowest `i2cPortId` is the default. Boards with more than one I2C port (for example, a STEMMA QT connector on a second port) should flag the default port explicitly:
+
+```
+"i2cPorts": [
+    {
+        "i2cPortId": 0,
+        "SDA": 41,
+        "SCL": 40
+    },
+    {
+        "i2cPortId": 1,
+        "SDA": 41,
+        "SCL": 40,
+        "default": true
+    }
+],
+```
+
+## SPI Components
+
+Every HDM must include a `spiBuses` array describing the SPI buses the hardware exposes. Each entry has `miso`, `mosi`, and `sck` keys, and each value is the `name` of a pin in the `digitalPins` array. Hardware without an SPI bus should use an empty array: `"spiBuses": []`.
+
+The following HDM snippet defines an SPI bus using the `D37` pin for MISO, the `D35` pin for MOSI, and the `D36` pin for SCK.
+
+```
+"spiBuses": [
+    {
+        "miso": "D37",
+        "mosi": "D35",
+        "sck": "D36"
+    }
+],
+```
+
+Boards with more than one SPI bus (for example, a Raspberry Pi's `SPI0` and `SPI1`) add an entry for each one:
+
+```
+"spiBuses": [
+    {
+        "miso": "D9",
+        "mosi": "D10",
+        "sck": "D11"
+    },
+    {
+        "miso": "D19",
+        "mosi": "D20",
+        "sck": "D21"
+    }
+],
+```
+
 # Examples
 
 Example hardware descriptions can be found in the `boards/` directory.

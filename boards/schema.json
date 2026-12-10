@@ -80,7 +80,7 @@
     "components": {
       "description": "List of available pins and I2C ports for this board.",
       "type": "object",
-      "required": [ "digitalPins", "analogPins", "i2cPorts" ],
+      "required": [ "digitalPins", "analogPins", "i2cPorts", "spiBuses" ],
       "additionalProperties": false,
       "properties": {
         "digitalPins": {
@@ -169,7 +169,38 @@
             "properties": {
               "i2cPortId": { "type": "number" },
               "SDA": { "type": "number" },
-              "SCL": { "type": "number" }
+              "SCL": { "type": "number" },
+              "default": {
+                "description": "Whether this I2C port is enabled/selected by default. Optional; defaults to false. If no port is flagged, the port with the lowest i2cPortId is the default.",
+                "type": "boolean",
+                "default": false
+              }
+            }
+          }
+        },
+        "spiBuses": {
+          "description": "Information about the SPI buses present on this board. Each value should match the 'name' of an entry in digitalPins.",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [ "miso", "mosi", "sck" ],
+            "additionalProperties": false,
+            "properties": {
+              "miso": {
+                "description": "The digitalPins 'name' of this bus's MISO pin.",
+                "type": "string",
+                "minLength": 1
+              },
+              "mosi": {
+                "description": "The digitalPins 'name' of this bus's MOSI pin.",
+                "type": "string",
+                "minLength": 1
+              },
+              "sck": {
+                "description": "The digitalPins 'name' of this bus's SCK pin.",
+                "type": "string",
+                "minLength": 1
+              }
             }
           }
         }
