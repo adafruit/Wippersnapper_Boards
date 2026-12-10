@@ -43,6 +43,11 @@
       "type": "lc709203f:unitless-percent",
       "period": 30,
       "i2cAddress": 11,
+      "i2cDescriptor": {
+        "scl": 4,
+        "sda": 3,
+        "i2cAddress": 11
+      },
       "sensorType": "unitless-percent"
     },
     {
@@ -51,6 +56,11 @@
       "type": "lc709203f:voltage",
       "period": 30,
       "i2cAddress": 11,
+      "i2cDescriptor": {
+        "scl": 4,
+        "sda": 3,
+        "i2cAddress": 11
+      },
       "sensorType": "voltage"
     },
     {
@@ -59,6 +69,11 @@
       "type": "max17048:unitless-percent",
       "period": 30,
       "i2cAddress": 54,
+      "i2cDescriptor": {
+        "scl": 4,
+        "sda": 3,
+        "i2cAddress": 54
+      },
       "sensorType": "unitless-percent"
     },
     {
@@ -67,6 +82,11 @@
       "type": "max17048:voltage",
       "period": 30,
       "i2cAddress": 54,
+      "i2cDescriptor": {
+        "scl": 4,
+        "sda": 3,
+        "i2cAddress": 54
+      },
       "sensorType": "voltage"
     }
   ]

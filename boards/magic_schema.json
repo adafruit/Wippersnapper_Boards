@@ -60,6 +60,17 @@
           "pull": { "type": "string" },
           "isI2C": { "type": "boolean", "const": true },
           "i2cAddress": { "type": "integer" },
+          "i2cDescriptor": {
+            "description": "The I2C bus and address this component is found on.",
+            "type": "object",
+            "required": [ "scl", "sda", "i2cAddress" ],
+            "properties": {
+              "scl": { "type": "integer" },
+              "sda": { "type": "integer" },
+              "i2cAddress": { "type": "integer" }
+            },
+            "additionalProperties": false
+          },
           "sensorType": { "type": "string" },
           "isPWM": { "type": "boolean", "const": true },
           "pwmSetting": { "type": "string" },
@@ -138,6 +149,7 @@
               "selected": {},
               "period": {},
               "i2cAddress": {},
+              "i2cDescriptor": {},
               "sensorType": {}
             },
             "additionalProperties": false
@@ -216,6 +228,7 @@
               "isDisplay": {},
               "name": {},
               "type": {},
+              "i2cDescriptor": {},
               "displayType": {},
               "driver": {},
               "spiBus": {},
