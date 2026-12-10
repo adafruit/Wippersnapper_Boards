@@ -101,7 +101,7 @@
             "name": "D5",
             "displayName": "EPD BUSY",
             "dataType": "bool",
-            "direction": "OUTPUT",
+            "direction": "INPUT",
             "isHardwired": true
          },
          {
@@ -123,6 +123,24 @@
             "displayName": "EPD CS",
             "dataType": "bool",
             "direction": "OUTPUT",
+            "isHardwired": true
+         },
+         {
+            "name": "D35",
+            "displayName": "MOSI",
+            "dataType": "bool",
+            "isHardwired": true
+         },
+         {
+            "name": "D36",
+            "displayName": "SCK",
+            "dataType": "bool",
+            "isHardwired": true
+         },
+         {
+            "name": "D37",
+            "displayName": "MISO",
+            "dataType": "bool",
             "isHardwired": true
          },
          {
@@ -172,6 +190,12 @@
             "SCL": 34
          }
       ],
-      "spiBuses": []
+      "spiBuses": [
+         {
+            "miso": "D37",
+            "mosi": "D35",
+            "sck": "D36"
+         }
+      ]
    }
 }
