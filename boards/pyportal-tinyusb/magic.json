@@ -1,5 +1,5 @@
 {
-  "exportVersion": "1.0.0",
+  "exportVersion": "1.1.0",
   "exportedBy": "Adafruit",
   "exportedAt": "2023-11-15T19:41:28.465Z",
   "exportedFromDevice": {
@@ -40,6 +40,11 @@
       "type": "adt7410:ambient-temp",
       "period": 30,
       "i2cAddress": 72,
+      "i2cDescriptor": {
+        "scl": 28,
+        "sda": 27,
+        "i2cAddress": 72
+      },
       "sensorType": "ambient-temp"
     },
     {
@@ -48,6 +53,11 @@
       "type": "adt7410:ambient-temp-fahrenheit",
       "period": 30,
       "i2cAddress": 72,
+      "i2cDescriptor": {
+        "scl": 28,
+        "sda": 27,
+        "i2cAddress": 72
+      },
       "sensorType": "ambient-temp-fahrenheit"
     },
     {
