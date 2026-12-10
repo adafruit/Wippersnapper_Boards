@@ -19,7 +19,7 @@
         "csPinName": "D8"
         "mosiPinName": "D35",
         "sckPinName": "D36",
-        "misoPinName": "D37",
+        "misoPinName": "D37"
       },
       "busyPinName": "D5",
       "dcPinName": "D7",
