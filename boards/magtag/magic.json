@@ -15,6 +15,9 @@
       "textSize": 3,
       "rstPinName": "D6",
       "csPinName": "D8",
+      "spiDescriptor": {
+        "csPinName": "D8"
+      },
       "busyPinName": "D5",
       "dcPinName": "D7",
       "spiBus": 0,

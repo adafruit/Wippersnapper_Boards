@@ -110,6 +110,17 @@
           "misoPinName": { "type": "string" },
           "sckPinName": { "type": "string" },
           "epdMode": { "type": "string" },
+          "spiDescriptor": {
+            "description": "The SPI pins this component is connected to.",
+            "type": "object",
+            "properties": {
+              "mosiPinName": { "type": "string" },
+              "misoPinName": { "type": "string" },
+              "sckPinName": { "type": "string" },
+              "csPinName": { "type": "string" }
+            },
+            "additionalProperties": false
+          },
           "visualization": {
             "description": "Allows overriding the default visualization settings for this component type.",
             "type": "object",
@@ -244,7 +255,8 @@
               "mosiPinName": {},
               "misoPinName": {},
               "sckPinName": {},
-              "epdMode": {}
+              "epdMode": {},
+              "spiDescriptor": {}
             },
             "additionalProperties": false
           }

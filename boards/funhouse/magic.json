@@ -22,6 +22,12 @@
       "mosiPinName": "D35",
       "sckPinName": "D36",
       "misoPinName": "D37",
+      "spiDescriptor": {
+        "mosiPinName": "D35",
+        "misoPinName": "D37",
+        "sckPinName": "D36",
+        "csPinName": "D40"
+      },
       "textSize": 3,
       "isDisplay": true
     },
