@@ -1,5 +1,5 @@
 {
-  "exportVersion": "1.0.0",
+  "exportVersion": "1.1.0",
   "exportedBy": "Adafruit",
   "exportedAt": "2023-11-13T19:41:29.465Z",
   "exportedFromDevice": {
@@ -22,6 +22,12 @@
       "mosiPinName": "D35",
       "sckPinName": "D36",
       "misoPinName": "D37",
+      "spiDescriptor": {
+        "mosiPinName": "D35",
+        "misoPinName": "D37",
+        "sckPinName": "D36",
+        "csPinName": "D7"
+      },
       "textSize": 3,
       "isDisplay": true
     },
@@ -61,6 +67,11 @@
       "type": "lc709203f:unitless-percent",
       "period": 30,
       "i2cAddress": 11,
+      "i2cDescriptor": {
+        "scl": 41,
+        "sda": 42,
+        "i2cAddress": 11
+      },
       "sensorType": "unitless-percent"
     },
     {
@@ -69,6 +80,11 @@
       "type": "lc709203f:voltage",
       "period": 30,
       "i2cAddress": 11,
+      "i2cDescriptor": {
+        "scl": 41,
+        "sda": 42,
+        "i2cAddress": 11
+      },
       "sensorType": "voltage"
     },
     {
@@ -77,6 +93,11 @@
       "type": "max17048:unitless-percent",
       "period": 30,
       "i2cAddress": 54,
+      "i2cDescriptor": {
+        "scl": 41,
+        "sda": 42,
+        "i2cAddress": 54
+      },
       "sensorType": "unitless-percent"
     },
     {
@@ -85,6 +106,11 @@
       "type": "max17048:voltage",
       "period": 30,
       "i2cAddress": 54,
+      "i2cDescriptor": {
+        "scl": 41,
+        "sda": 42,
+        "i2cAddress": 54
+      },
       "sensorType": "voltage"
     }
   ]

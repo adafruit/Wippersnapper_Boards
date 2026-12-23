@@ -1,5 +1,5 @@
 {
-  "exportVersion": "1.0.0",
+  "exportVersion": "1.1.0",
   "exportedBy": "Adafruit",
   "exportedAt": "2023-11-13T19:26:40.834Z",
   "exportedFromDevice": {
@@ -22,6 +22,11 @@
       "type": "max17048:unitless-percent",
       "period": 30,
       "i2cAddress": 54,
+      "i2cDescriptor": {
+        "scl": 34,
+        "sda": 33,
+        "i2cAddress": 54
+      },
       "sensorType": "unitless-percent"
     },
     {
@@ -30,6 +35,11 @@
       "type": "max17048:voltage",
       "period": 30,
       "i2cAddress": 54,
+      "i2cDescriptor": {
+        "scl": 34,
+        "sda": 33,
+        "i2cAddress": 54
+      },
       "sensorType": "voltage"
     },
     {

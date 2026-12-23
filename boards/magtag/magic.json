@@ -1,5 +1,5 @@
 {
-  "exportVersion": "1.0.0",
+  "exportVersion": "1.1.0",
   "exportedBy": "Adafruit",
   "exportedAt": "2023-11-10T21:46:02.003Z",
   "exportedFromDevice": {
@@ -15,6 +15,12 @@
       "textSize": 3,
       "rstPinName": "D6",
       "csPinName": "D8",
+      "spiDescriptor": {
+        "csPinName": "D8",
+        "mosiPinName": "D35",
+        "sckPinName": "D36",
+        "misoPinName": "D37"
+      },
       "busyPinName": "D5",
       "dcPinName": "D7",
       "mosiPinName": "D35",
